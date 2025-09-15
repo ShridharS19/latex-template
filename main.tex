@@ -1,0 +1,33 @@
+\documentclass[12pt]{article}
+
+% --- Packages ---
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{hyperref}
+\usepackage{cleveref}
+\usepackage{microtype}
+
+% --- Bibliography ---
+\usepackage[backend=biber,style=alphabetic]{biblatex}
+\addbibresource{refs.bib}
+
+% --- Personal macros (keeps preamble clean) ---
+\input{macros/macros.tex}
+
+\begin{document}
+
+\title{My Title}
+\author{My Name}
+\date{\today}
+\maketitle
+
+\begin{abstract}
+Short abstract goes here.
+\end{abstract}
+
+\input{sections/intro}
+
+\printbibliography
+
+\end{document}
