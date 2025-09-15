@@ -1,13 +1,14 @@
 # Fdb version 4
-["biber main"] 1757928878.87865 "main.bcf" "main.bbl" "main" 1757929143.51286 0
-  "main.bcf" 1757929143.35447 107796 56fb96f8d80d20632084bcfeb53bde62 "pdflatex"
+["biber main"] 1757930063.52488 "main.bcf" "main.bbl" "main" 1757930072.03095 0
+  "main.bcf" 1757930071.8855 107865 bdf10af77b437a8f15ee904813694612 "pdflatex"
+  "refs.bib" 1757929158.83654 166 85b5e5f8f75c5e19de8820b500c96d09 ""
   (generated)
   "main.bbl"
   "main.blg"
   (rewritten before read)
-["pdflatex"] 1757929140.59777 "/home/shridhar/projects/latex-templates/my-paper/main.tex" "main.pdf" "main" 1757929143.5135 0
+["pdflatex"] 1757930069.96226 "/home/shridhar/projects/latex-templates/my-paper/main.tex" "main.pdf" "main" 1757930072.03153 0
   "/etc/texmf/web2c/texmf.cnf" 1757927307.22664 475 c0e671620eb5563b2130f56340a5fde8 ""
-  "/home/shridhar/projects/latex-templates/my-paper/main.tex" 1757928842.08912 584 66257d715023605fdc27cb482d0ce553 ""
+  "/home/shridhar/projects/latex-templates/my-paper/main.tex" 1757929333.29107 591 12acf2e02b69713f91f324bddf83d218 ""
   "/usr/share/texlive/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/share/texlive/texmf-dist/fonts/tfm/public/amsfonts/cmextra/cmex7.tfm" 1246382020 1004 54797486969f23fa377b128694d548df ""
   "/usr/share/texlive/texmf-dist/fonts/tfm/public/amsfonts/cmextra/cmex8.tfm" 1246382020 988 bdf658c3bfc2d96d3c8b02cfc1c94c20 ""
@@ -29,6 +30,7 @@
   "/usr/share/texlive/texmf-dist/fonts/tfm/public/cm/cmsy10.tfm" 1136768653 1124 6c73e740cf17375f03eec0ee63599741 ""
   "/usr/share/texlive/texmf-dist/fonts/tfm/public/cm/cmsy6.tfm" 1136768653 1116 933a60c408fc0a863a92debe84b2d294 ""
   "/usr/share/texlive/texmf-dist/fonts/tfm/public/cm/cmsy8.tfm" 1136768653 1120 8b7d695260f3cff42e636090a8002094 ""
+  "/usr/share/texlive/texmf-dist/fonts/tfm/public/cm/cmti12.tfm" 1136768653 1484 ed72f8f5cf654cda15ecc8e32bfcbee5 ""
   "/usr/share/texlive/texmf-dist/fonts/tfm/public/cm/cmtt12.tfm" 1136768653 772 9a936b7f5e2ff0557fce0f62822f0bbf ""
   "/usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb" 1248133631 34811 78b52f49e893bcba91bd7581cdc144c0 ""
   "/usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb" 1248133631 32080 340ef9bf63678554ee606688e7b5339d ""
@@ -39,6 +41,7 @@
   "/usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr17.pfb" 1248133631 32362 179c33bbf43f19adbb3825bb4e36e57a ""
   "/usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb" 1248133631 32726 0a1aea6fcd6468ee2cf64d891f5c43c8 ""
   "/usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb" 1248133631 32569 5e5ddc8df908dea60932f3c484a54c0d ""
+  "/usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmti12.pfb" 1248133631 36118 fad905eba93cff5bce1e185fe980a177 ""
   "/usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt12.pfb" 1248133631 24252 1e4e051947e12dfb50fee0b7f4e26e3a ""
   "/usr/share/texlive/texmf-dist/tex/context/base/mkii/supp-pdf.mkii" 1461363279 71627 94eb9990bed73c364d7f53f960cc8c5b ""
   "/usr/share/texlive/texmf-dist/tex/generic/atbegshi/atbegshi.sty" 1575674566 24708 5584a51a7101caf7e6bbf1fc27d8f7b1 ""
@@ -121,12 +124,12 @@
   "/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map" 1757927366.16543 5472669 54eaf61a88b6b7896ebd0dac973cb29c ""
   "/var/lib/texmf/web2c/pdftex/pdflatex.fmt" 1757927590 8215303 39f1a5670a33594336b01a2bad1faf5e ""
   "macros/macros.tex" 1757929111.74194 254 dd26f882ada62d9d1402cd946ba0fea0 ""
-  "main.aux" 1757929143.35051 493 ab53a2622c14b3140c485e8a69dcd9bd "pdflatex"
-  "main.bbl" 1757928880.75458 466 ee04f40f768daeed26442158e95aba61 "biber main"
-  "main.out" 1757929143.35447 103 9814c2d956916adb9290eca4e25c967a "pdflatex"
-  "main.run.xml" 1757929143.35843 2305 6f2db2c7fdb8690081283d767cdc3b84 "pdflatex"
-  "main.tex" 1757928842.08912 584 66257d715023605fdc27cb482d0ce553 ""
-  "sections/intro.tex" 1757929138.22783 245 9055113bd4c38677daca35d0ab3c4682 ""
+  "main.aux" 1757930071.88149 636 f8f91e091e14a3480caa0d692dead4aa "pdflatex"
+  "main.bbl" 1757930065.31509 1583 6becd6f3fda2507bbf5601f5544e0c50 "biber main"
+  "main.out" 1757930071.88149 103 9814c2d956916adb9290eca4e25c967a "pdflatex"
+  "main.run.xml" 1757930071.8895 2305 6f2db2c7fdb8690081283d767cdc3b84 "pdflatex"
+  "main.tex" 1757929333.29107 591 12acf2e02b69713f91f324bddf83d218 ""
+  "sections/intro.tex" 1757930061.46829 298 282adb93e514c0e6339c765bca78b88b ""
   (generated)
   "main.aux"
   "main.bcf"
